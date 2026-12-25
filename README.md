@@ -1,6 +1,6 @@
 # 📊 LeetCode Progress — [srujyama](https://leetcode.com/u/srujyama/)
 
-> Auto-updated by GitHub Actions · Last updated: **2026-12-24 06:24 UTC**
+> Auto-updated by GitHub Actions · Last updated: **2026-12-25 06:29 UTC**
 
 **5 / 4152 solved** · 🔥 Streak: **3** day(s) · 📅 Active days: **7** · 🏅 Ranking: **#5,000,001**
 
@@ -32,6 +32,7 @@
 
 | Date | Total | Easy | Medium | Hard | Streak |
 |---|---:|---:|---:|---:|---:|
+| 2026-12-25 | 5 | 3 | 2 | 0 | 3 |
 | 2026-12-24 | 5 | 3 | 2 | 0 | 3 |
 | 2026-11-17 | 5 | 3 | 2 | 0 | 3 |
 | 2026-11-16 | 5 | 3 | 2 | 0 | 3 |
@@ -61,7 +62,6 @@
 | 2026-10-18 | 5 | 3 | 2 | 0 | 3 |
 | 2026-10-17 | 5 | 3 | 2 | 0 | 3 |
 | 2026-10-16 | 5 | 3 | 2 | 0 | 3 |
-| 2026-10-15 | 5 | 3 | 2 | 0 | 3 |
 
 ---
 
